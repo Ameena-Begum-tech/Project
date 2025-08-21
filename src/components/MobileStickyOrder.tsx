@@ -7,11 +7,12 @@ import { ShoppingCart } from 'lucide-react';
 
 export const MobileStickyOrder: React.FC = () => {
   const handleOrderClick = () => {
-    console.log('Order button clicked from mobile sticky button');
+  console.log('Order button clicked from mobile sticky button');
 
-    // Redirect to Razorpay payment link
-    window.location.href = 'https://rzp.io/rzp/CglMnpjr';
-  };
+  // Open Razorpay link in a new tab
+  window.open('https://rzp.io/rzp/CglMnpjr', '_blank', 'noopener,noreferrer');
+};
+
 
   return (
     <div

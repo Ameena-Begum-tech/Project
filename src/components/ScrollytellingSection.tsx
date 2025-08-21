@@ -225,11 +225,13 @@ export const ScrollytellingSection: React.FC = () => {
 
   // Circle size configuration - adjust this value to change the left circle size
   const circleSize = 'w-40 h-40 sm:w-56 sm:h-56 lg:w-[18rem] lg:h-[18rem]';
-  const handleOrderClick = () => {
-    console.log('CTA Order button clicked');
-    // Redirect to Razorpay payment link
-    window.location.href = 'https://rzp.io/rzp/CglMnpjr';
-  };
+const handleOrderClick = () => {
+  console.log('Order button clicked from mobile sticky button');
+
+  // Open Razorpay link in a new tab
+  window.open('https://rzp.io/rzp/CglMnpjr', '_blank', 'noopener,noreferrer');
+};
+
 
   return (
     <section id="kit-contents" className="relative z-10 py-8 sm:py-12">

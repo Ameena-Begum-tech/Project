@@ -17,11 +17,13 @@ const differences = [
 ];
 
 export const RitualSection: React.FC = () => {
-  const handleOrderClick = () => {
-    console.log('CTA Order button clicked');
-    // Redirect to Razorpay payment link
-    window.location.href = 'https://rzp.io/rzp/CglMnpjr';
-  };
+const handleOrderClick = () => {
+  console.log('Order button clicked from mobile sticky button');
+
+  // Open Razorpay link in a new tab
+  window.open('https://rzp.io/rzp/CglMnpjr', '_blank', 'noopener,noreferrer');
+};
+
   return (
     <AnimatedSection id="ritual" className="py-20 relative z-10">
       <div className="container mx-auto px-6">

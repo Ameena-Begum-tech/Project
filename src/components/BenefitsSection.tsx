@@ -18,10 +18,12 @@ const benefits = [
 
 export const BenefitsSection: React.FC = () => {
    const handleOrderClick = () => {
-    console.log('CTA Order button clicked');
-    // Redirect to Razorpay payment link
-    window.location.href = 'https://rzp.io/rzp/CglMnpjr';
-  };
+  console.log('Order button clicked from mobile sticky button');
+
+  // Open Razorpay link in a new tab
+  window.open('https://rzp.io/rzp/CglMnpjr', '_blank', 'noopener,noreferrer');
+};
+
 
 
   return (

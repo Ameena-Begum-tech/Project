@@ -12,7 +12,7 @@ export const HeroSection: React.FC = () => {
         <div className="animate-float">
           <div className="relative inline-block">
             {/* Responsive image container - height 60% of viewport */}
-            <div className="mx-auto mb-8 relative h-[60vh] w-auto">
+            <div className="mx-auto mb-0 relative h-[60vh] w-auto">
               {/* Background glow with pulsing effect */}
               <div className="absolute inset-0 rounded-full bg-gradient-to-r from-orange-500/20 to-red-500/20 blur-xl animate-pulse"></div>
               {/* Hero image */}
